@@ -1,0 +1,9 @@
+
+    Products with confirmed manufacturing defects reported
+    within seven days of delivery qualify for replacement.
+
+    After seven days, eligible products qualify for repair
+    during their warranty period.
+
+    Accidental damage is excluded.
+    

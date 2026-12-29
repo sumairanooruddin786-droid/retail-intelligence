@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retail Intelligence Desk</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10302f;--teal:#0f5c5a;--paper:#f3f7f6;--card:#fff;--sun:#f2b134;--line:#d5e2e0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Figtree,sans-serif}
+h1,h2,b.n{font-family:'Bricolage Grotesque',sans-serif;margin:0}
+header{background:var(--teal);color:#fff;padding:26px 5vw}header h1{font-size:2rem}
+main{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;padding:24px 5vw}@media(max-width:850px){main{grid-template-columns:1fr}}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:20px}
+.k{display:flex;flex-wrap:wrap;gap:28px}b.n{display:block;font-size:1.5rem}
+.r{display:grid;grid-template-columns:130px 1fr 90px;gap:10px;margin:6px 0;align-items:center}.r i{display:block;height:12px;background:var(--teal);border-radius:3px}.r span:last-child{text-align:right}
+button,input{font:inherit;border-radius:8px;border:1px solid var(--line);padding:9px 12px}button{cursor:pointer;background:#fff;color:var(--ink)}
+button.go{background:var(--sun);border-color:var(--sun);font-weight:600}input{flex:1;min-width:0}form{display:flex;gap:8px}
+#log{max-height:520px;overflow:auto;margin:12px 0}.q{font-weight:600;margin-top:16px}.a{white-space:pre-wrap;border-left:4px solid var(--sun);padding-left:12px}
+.t{color:var(--teal);font-size:.85rem}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}a{color:var(--teal);font-weight:600}
+</style>
+<header><h1>Retail Intelligence Desk</h1>Sales, customer complaints and company policy in one place</header>
+<main><div>
+<section><h2>Ask the manager agent</h2><div id="log" aria-live="polite"></div><div class="chips" id="chips"></div>
+<form id="f"><input id="q" placeholder="Ask about sales, complaints or policy" aria-label="Your question" required minlength="2"><button class="go">Ask</button></form></section>
+</div><div><section class="k" id="k">Loading…</section><div id="charts"></div><a href="/api/reviews.csv">Download classified reviews</a></div></main>
+<script>
+const $=id=>document.getElementById(id),num=v=>Math.round(v).toLocaleString();
+function el(tag,cls,text,parent){const e=document.createElement(tag);e.className=cls;e.textContent=text;parent.append(e);return e}
+function bars(title,obj,unit=''){const s=el('section','','',$('charts'));el('h2','',title,s);const max=Math.max(...Object.values(obj));
+for(const[n,v]of Object.entries(obj)){const r=el('div','r','',s);el('span','',n,r);el('i','','',el('span','','',r)).style.width=100*v/max+'%';el('span','',(unit?v:num(v))+unit,r)}}
+fetch('/api/dashboard').then(r=>r.json()).then(d=>{const s=d.summary;$('k').textContent='';
+for(const[l,v]of[['Net revenue (PKR)',s.net],['Discounts (PKR)',s.discount],['Completed orders',s.completed_orders],['Duplicates removed',s.duplicates_removed]]){const x=el('div','','',$('k'));el('b','n',num(v),x);el('span','',l,x)}
+bars('Revenue by product (PKR)',Object.fromEntries(d.products.map(p=>[p.product_name,p.revenue])));bars('Monthly sales (PKR)',d.monthly);
+bars('Defect complaint rate',Object.fromEntries([...d.products].sort((a,b)=>b.defect_rate-a.defect_rate).map(p=>[p.product_name,p.defect_rate])),'%');bars('Review categories',d.categories)});
+async function ask(t){el('div','q',t,$('log'));const a=el('div','a','Working…',$('log'));
+try{const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:t})});if(!r.ok)throw 0;const d=await r.json();
+a.textContent=d.answer;el('div','t','Agents used: '+d.agents.join(', '),a);
+if(d.sources.length){const x=el('details','t','',a);el('summary','','Sources',x);d.sources.forEach(c=>el('div','',`${c.source}, chunk ${c.chunk}: ${c.text}`,x))}}
+catch{a.textContent='No answer received. Check that the server is running, then ask again.'}a.scrollIntoView({block:'nearest'})}
+['Which product generated the highest revenue?','Which product received the most defect complaints?',"What is the company's refund policy?",'Which products should management investigate first?','Can a customer replace defective earbuds after five days?','Analyze customer complaints and recommend improvements'].forEach(t=>el('button','',t,$('chips')).onclick=()=>ask(t));
+$('f').onsubmit=e=>{e.preventDefault();ask($('q').value);$('q').value=''};
+</script>

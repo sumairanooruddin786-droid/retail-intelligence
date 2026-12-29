@@ -1,0 +1,13 @@
+product_id,product_name,category,price_pkr
+1,Fan,Cooling,8500
+2,Cooler,Cooling,23500
+3,Blender,Kitchen,6400
+4,Kettle,Kitchen,4100
+5,Air Fryer,Kitchen,17200
+6,Speaker,Audio,5600
+7,Earbuds,Audio,3700
+8,Headphones,Audio,8900
+9,Lamp,Office,3200
+10,Mouse,Office,2300
+11,Keyboard,Office,4800
+12,Webcam,Office,7300

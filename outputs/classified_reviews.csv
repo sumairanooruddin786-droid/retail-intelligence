@@ -1,0 +1,1201 @@
+review_id,order_id,review_text,category
+1,2522,The casing cracked during normal use.,Product Defect
+2,3299,An accessory was missing.,Order Fulfillment
+3,3104,Everything works perfectly.,Positive Feedback
+4,1165,Excellent product quality.,Positive Feedback
+5,2463,The power button is broken.,Product Defect
+6,4141,My refund is still pending.,Billing
+7,1195,My order arrived three days late.,Delivery
+8,1159,The courier never contacted me.,Delivery
+9,4689,I am very satisfied with my purchase.,Positive Feedback
+10,1313,I am very satisfied with my purchase.,Positive Feedback
+11,2533,Tracking stopped updating.,Delivery
+12,4101,Great value for money.,Positive Feedback
+13,2822,I am very satisfied with my purchase.,Positive Feedback
+14,4414,I would definitely purchase again.,Positive Feedback
+15,1486,The parcel arrived at the wrong address.,Delivery
+16,2592,Excellent product quality.,Positive Feedback
+17,2254,I received a different colour.,Order Fulfillment
+18,4287,The invoice amount is incorrect.,Billing
+19,460,My order arrived three days late.,Delivery
+20,2532,Excellent product quality.,Positive Feedback
+21,1743,I would definitely purchase again.,Positive Feedback
+22,4230,The courier never contacted me.,Delivery
+23,2483,The courier never contacted me.,Delivery
+24,4031,The product keeps switching off.,Product Defect
+25,1421,I am very satisfied with my purchase.,Positive Feedback
+26,4788,The courier never contacted me.,Delivery
+27,1980,The product keeps switching off.,Product Defect
+28,3892,Everything works perfectly.,Positive Feedback
+29,2493,Great value for money.,Positive Feedback
+30,4841,Excellent product quality.,Positive Feedback
+31,4556,Excellent product quality.,Positive Feedback
+32,3007,The courier never contacted me.,Delivery
+33,2729,I would definitely purchase again.,Positive Feedback
+34,866,My order arrived three days late.,Delivery
+35,3101,Everything works perfectly.,Positive Feedback
+36,1354,The invoice amount is incorrect.,Billing
+37,3851,Excellent product quality.,Positive Feedback
+38,3423,The courier never contacted me.,Delivery
+39,4977,Excellent product quality.,Positive Feedback
+40,4515,I am very satisfied with my purchase.,Positive Feedback
+41,515,It overheats within minutes.,Product Defect
+42,4576,Everything works perfectly.,Positive Feedback
+43,2860,Delivery was postponed twice.,Delivery
+44,711,The parcel arrived at the wrong address.,Delivery
+45,1471,Everything works perfectly.,Positive Feedback
+46,2180,My discount was not applied.,Billing
+47,2839,The power button is broken.,Product Defect
+48,3347,My discount was not applied.,Billing
+49,1842,My order arrived three days late.,Delivery
+50,1751,I am very satisfied with my purchase.,Positive Feedback
+51,4210,My order arrived three days late.,Delivery
+52,4169,Everything works perfectly.,Positive Feedback
+53,1384,I would definitely purchase again.,Positive Feedback
+54,4316,Excellent product quality.,Positive Feedback
+55,3558,Excellent product quality.,Positive Feedback
+56,1246,My discount was not applied.,Billing
+57,4181,Excellent product quality.,Positive Feedback
+58,4118,I would definitely purchase again.,Positive Feedback
+59,4125,I am very satisfied with my purchase.,Positive Feedback
+60,2595,Delivery was postponed twice.,Delivery
+61,2080,Excellent product quality.,Positive Feedback
+62,1749,The parcel arrived at the wrong address.,Delivery
+63,3147,Everything works perfectly.,Positive Feedback
+64,2829,Everything works perfectly.,Positive Feedback
+65,4117,Part of my order was missing.,Order Fulfillment
+66,27,The power button is broken.,Product Defect
+67,915,I am very satisfied with my purchase.,Positive Feedback
+68,3677,The product keeps switching off.,Product Defect
+69,3950,Delivery was postponed twice.,Delivery
+70,689,Tracking stopped updating.,Delivery
+71,3816,Excellent product quality.,Positive Feedback
+72,3272,I would definitely purchase again.,Positive Feedback
+73,2654,Excellent product quality.,Positive Feedback
+74,1485,The product stopped working after two days.,Product Defect
+75,2662,I am very satisfied with my purchase.,Positive Feedback
+76,2073,The power button is broken.,Product Defect
+77,3123,I was charged twice.,Billing
+78,1098,Everything works perfectly.,Positive Feedback
+79,1915,I was charged an additional fee.,Billing
+80,1791,Great value for money.,Positive Feedback
+81,3934,I was charged an additional fee.,Billing
+82,3520,I would definitely purchase again.,Positive Feedback
+83,4192,The power button is broken.,Product Defect
+84,3729,It overheats within minutes.,Product Defect
+85,3111,Excellent product quality.,Positive Feedback
+86,767,Everything works perfectly.,Positive Feedback
+87,3543,The casing cracked during normal use.,Product Defect
+88,1761,Great value for money.,Positive Feedback
+89,2246,I am very satisfied with my purchase.,Positive Feedback
+90,1788,I would definitely purchase again.,Positive Feedback
+91,4463,Great value for money.,Positive Feedback
+92,4637,I was charged twice.,Billing
+93,3332,The product stopped working after two days.,Product Defect
+94,4205,Everything works perfectly.,Positive Feedback
+95,520,I am very satisfied with my purchase.,Positive Feedback
+96,360,I would definitely purchase again.,Positive Feedback
+97,869,I am very satisfied with my purchase.,Positive Feedback
+98,1301,Part of my order was missing.,Order Fulfillment
+99,1646,I am very satisfied with my purchase.,Positive Feedback
+100,3023,I received a different colour.,Order Fulfillment
+101,2540,The casing cracked during normal use.,Product Defect
+102,2543,I am very satisfied with my purchase.,Positive Feedback
+103,3248,The courier never contacted me.,Delivery
+104,1558,Excellent product quality.,Positive Feedback
+105,3832,The power button is broken.,Product Defect
+106,1805,The product keeps switching off.,Product Defect
+107,2326,The invoice amount is incorrect.,Billing
+108,2474,The box was empty.,Order Fulfillment
+109,2826,Everything works perfectly.,Positive Feedback
+110,1716,Great value for money.,Positive Feedback
+111,3888,The courier never contacted me.,Delivery
+112,1137,Excellent product quality.,Positive Feedback
+113,2406,Delivery was postponed twice.,Delivery
+114,2166,The product keeps switching off.,Product Defect
+115,4570,My refund is still pending.,Billing
+116,3406,Everything works perfectly.,Positive Feedback
+117,4206,I received the wrong product.,Order Fulfillment
+118,1643,The casing cracked during normal use.,Product Defect
+119,4321,I was charged an additional fee.,Billing
+120,1845,Tracking stopped updating.,Delivery
+121,4896,The product stopped working after two days.,Product Defect
+122,3507,An accessory was missing.,Order Fulfillment
+123,1725,Great value for money.,Positive Feedback
+124,1537,Everything works perfectly.,Positive Feedback
+125,459,Excellent product quality.,Positive Feedback
+126,1629,The product keeps switching off.,Product Defect
+127,4616,Tracking stopped updating.,Delivery
+128,1166,I received the wrong product.,Order Fulfillment
+129,2559,Everything works perfectly.,Positive Feedback
+130,4997,The parcel arrived at the wrong address.,Delivery
+131,218,Everything works perfectly.,Positive Feedback
+132,3474,Excellent product quality.,Positive Feedback
+133,3246,Great value for money.,Positive Feedback
+134,1762,The invoice amount is incorrect.,Billing
+135,530,The box was empty.,Order Fulfillment
+136,58,I am very satisfied with my purchase.,Positive Feedback
+137,4621,I would definitely purchase again.,Positive Feedback
+138,3416,Everything works perfectly.,Positive Feedback
+139,2086,Great value for money.,Positive Feedback
+140,168,I am very satisfied with my purchase.,Positive Feedback
+141,4052,Excellent product quality.,Positive Feedback
+142,4347,Excellent product quality.,Positive Feedback
+143,30,It overheats within minutes.,Product Defect
+144,756,Great value for money.,Positive Feedback
+145,175,The invoice amount is incorrect.,Billing
+146,2828,Great value for money.,Positive Feedback
+147,2891,Everything works perfectly.,Positive Feedback
+148,665,The courier never contacted me.,Delivery
+149,885,Excellent product quality.,Positive Feedback
+150,3643,Delivery was postponed twice.,Delivery
+151,486,I am very satisfied with my purchase.,Positive Feedback
+152,1893,The courier never contacted me.,Delivery
+153,1340,I would definitely purchase again.,Positive Feedback
+154,147,Part of my order was missing.,Order Fulfillment
+155,2858,Great value for money.,Positive Feedback
+156,1240,Excellent product quality.,Positive Feedback
+157,332,Everything works perfectly.,Positive Feedback
+158,2390,I am very satisfied with my purchase.,Positive Feedback
+159,280,Part of my order was missing.,Order Fulfillment
+160,1382,It overheats within minutes.,Product Defect
+161,3557,Excellent product quality.,Positive Feedback
+162,1502,Great value for money.,Positive Feedback
+163,2130,Everything works perfectly.,Positive Feedback
+164,2436,The parcel arrived at the wrong address.,Delivery
+165,3616,The product stopped working after two days.,Product Defect
+166,3977,I would definitely purchase again.,Positive Feedback
+167,4976,I received a different colour.,Order Fulfillment
+168,149,Great value for money.,Positive Feedback
+169,3001,My order arrived three days late.,Delivery
+170,2420,Delivery was postponed twice.,Delivery
+171,2206,Great value for money.,Positive Feedback
+172,4185,Excellent product quality.,Positive Feedback
+173,1220,The casing cracked during normal use.,Product Defect
+174,20,I would definitely purchase again.,Positive Feedback
+175,1984,The product keeps switching off.,Product Defect
+176,3096,Excellent product quality.,Positive Feedback
+177,1536,Delivery was postponed twice.,Delivery
+178,4022,The product keeps switching off.,Product Defect
+179,1278,Great value for money.,Positive Feedback
+180,2039,I would definitely purchase again.,Positive Feedback
+181,461,I was charged twice.,Billing
+182,4667,My refund is still pending.,Billing
+183,2492,Great value for money.,Positive Feedback
+184,842,The casing cracked during normal use.,Product Defect
+185,353,Everything works perfectly.,Positive Feedback
+186,940,Great value for money.,Positive Feedback
+187,2082,My order arrived three days late.,Delivery
+188,4080,Everything works perfectly.,Positive Feedback
+189,1518,Great value for money.,Positive Feedback
+190,3153,I am very satisfied with my purchase.,Positive Feedback
+191,3284,I am very satisfied with my purchase.,Positive Feedback
+192,3525,Excellent product quality.,Positive Feedback
+193,3346,My order arrived three days late.,Delivery
+194,4842,Everything works perfectly.,Positive Feedback
+195,3855,It overheats within minutes.,Product Defect
+196,1797,Great value for money.,Positive Feedback
+197,1709,Great value for money.,Positive Feedback
+198,3615,I am very satisfied with my purchase.,Positive Feedback
+199,4097,I was charged twice.,Billing
+200,333,I am very satisfied with my purchase.,Positive Feedback
+201,1722,I am very satisfied with my purchase.,Positive Feedback
+202,1781,Part of my order was missing.,Order Fulfillment
+203,2244,Excellent product quality.,Positive Feedback
+204,663,Excellent product quality.,Positive Feedback
+205,4652,Delivery was postponed twice.,Delivery
+206,4011,The parcel arrived at the wrong address.,Delivery
+207,954,Excellent product quality.,Positive Feedback
+208,749,The parcel arrived at the wrong address.,Delivery
+209,4874,The invoice amount is incorrect.,Billing
+210,4852,Excellent product quality.,Positive Feedback
+211,1294,I am very satisfied with my purchase.,Positive Feedback
+212,263,Tracking stopped updating.,Delivery
+213,4655,I would definitely purchase again.,Positive Feedback
+214,305,It overheats within minutes.,Product Defect
+215,3854,Tracking stopped updating.,Delivery
+216,2123,The power button is broken.,Product Defect
+217,2746,The invoice amount is incorrect.,Billing
+218,3499,I would definitely purchase again.,Positive Feedback
+219,4420,The power button is broken.,Product Defect
+220,331,I was charged an additional fee.,Billing
+221,105,Great value for money.,Positive Feedback
+222,2920,Everything works perfectly.,Positive Feedback
+223,3337,I would definitely purchase again.,Positive Feedback
+224,3759,The courier never contacted me.,Delivery
+225,2700,The courier never contacted me.,Delivery
+226,3898,The box was empty.,Order Fulfillment
+227,3375,I received a different colour.,Order Fulfillment
+228,3636,Everything works perfectly.,Positive Feedback
+229,1920,My order arrived three days late.,Delivery
+230,3471,The casing cracked during normal use.,Product Defect
+231,3981,My order arrived three days late.,Delivery
+232,1612,Everything works perfectly.,Positive Feedback
+233,38,I would definitely purchase again.,Positive Feedback
+234,807,Great value for money.,Positive Feedback
+235,4600,My order arrived three days late.,Delivery
+236,2512,I would definitely purchase again.,Positive Feedback
+237,122,Delivery was postponed twice.,Delivery
+238,3476,Tracking stopped updating.,Delivery
+239,491,Great value for money.,Positive Feedback
+240,2372,The product stopped working after two days.,Product Defect
+241,198,I would definitely purchase again.,Positive Feedback
+242,4284,I am very satisfied with my purchase.,Positive Feedback
+243,4835,The parcel arrived at the wrong address.,Delivery
+244,4906,Great value for money.,Positive Feedback
+245,523,It overheats within minutes.,Product Defect
+246,1005,Everything works perfectly.,Positive Feedback
+247,3259,The casing cracked during normal use.,Product Defect
+248,3442,Great value for money.,Positive Feedback
+249,587,I am very satisfied with my purchase.,Positive Feedback
+250,4682,The product keeps switching off.,Product Defect
+251,2773,I would definitely purchase again.,Positive Feedback
+252,2725,Everything works perfectly.,Positive Feedback
+253,134,Excellent product quality.,Positive Feedback
+254,3549,I would definitely purchase again.,Positive Feedback
+255,1233,I am very satisfied with my purchase.,Positive Feedback
+256,2438,The power button is broken.,Product Defect
+257,3865,I was charged twice.,Billing
+258,3460,The parcel arrived at the wrong address.,Delivery
+259,1824,I would definitely purchase again.,Positive Feedback
+260,4240,I am very satisfied with my purchase.,Positive Feedback
+261,1671,Part of my order was missing.,Order Fulfillment
+262,2480,Excellent product quality.,Positive Feedback
+263,1114,Everything works perfectly.,Positive Feedback
+264,1043,I received the wrong product.,Order Fulfillment
+265,161,Delivery was postponed twice.,Delivery
+266,2895,My refund is still pending.,Billing
+267,193,I am very satisfied with my purchase.,Positive Feedback
+268,4524,Great value for money.,Positive Feedback
+269,2640,Everything works perfectly.,Positive Feedback
+270,51,I was charged an additional fee.,Billing
+271,2520,My order arrived three days late.,Delivery
+272,346,Excellent product quality.,Positive Feedback
+273,1268,I am very satisfied with my purchase.,Positive Feedback
+274,321,Everything works perfectly.,Positive Feedback
+275,4112,The parcel arrived at the wrong address.,Delivery
+276,2517,Excellent product quality.,Positive Feedback
+277,4891,I am very satisfied with my purchase.,Positive Feedback
+278,3544,Excellent product quality.,Positive Feedback
+279,1202,I was charged an additional fee.,Billing
+280,2761,Everything works perfectly.,Positive Feedback
+281,4854,Everything works perfectly.,Positive Feedback
+282,2989,I would definitely purchase again.,Positive Feedback
+283,1182,The product stopped working after two days.,Product Defect
+284,166,Excellent product quality.,Positive Feedback
+285,2443,I would definitely purchase again.,Positive Feedback
+286,3092,The casing cracked during normal use.,Product Defect
+287,2265,The power button is broken.,Product Defect
+288,4915,Everything works perfectly.,Positive Feedback
+289,3151,Great value for money.,Positive Feedback
+290,2740,Everything works perfectly.,Positive Feedback
+291,3772,I am very satisfied with my purchase.,Positive Feedback
+292,2986,Great value for money.,Positive Feedback
+293,4930,Delivery was postponed twice.,Delivery
+294,541,Great value for money.,Positive Feedback
+295,892,Everything works perfectly.,Positive Feedback
+296,648,My refund is still pending.,Billing
+297,2996,I received a different colour.,Order Fulfillment
+298,4887,The invoice amount is incorrect.,Billing
+299,1357,The parcel arrived at the wrong address.,Delivery
+300,603,I would definitely purchase again.,Positive Feedback
+301,389,The parcel arrived at the wrong address.,Delivery
+302,2447,The product keeps switching off.,Product Defect
+303,2505,Excellent product quality.,Positive Feedback
+304,1674,Excellent product quality.,Positive Feedback
+305,22,It overheats within minutes.,Product Defect
+306,1282,I am very satisfied with my purchase.,Positive Feedback
+307,1345,Delivery was postponed twice.,Delivery
+308,946,Everything works perfectly.,Positive Feedback
+309,4912,I am very satisfied with my purchase.,Positive Feedback
+310,2805,The courier never contacted me.,Delivery
+311,3904,Everything works perfectly.,Positive Feedback
+312,3988,Great value for money.,Positive Feedback
+313,4496,The invoice amount is incorrect.,Billing
+314,2675,I am very satisfied with my purchase.,Positive Feedback
+315,2416,The casing cracked during normal use.,Product Defect
+316,3281,Excellent product quality.,Positive Feedback
+317,3237,Everything works perfectly.,Positive Feedback
+318,324,Great value for money.,Positive Feedback
+319,4679,Excellent product quality.,Positive Feedback
+320,1913,I am very satisfied with my purchase.,Positive Feedback
+321,81,My discount was not applied.,Billing
+322,1055,I am very satisfied with my purchase.,Positive Feedback
+323,1038,Great value for money.,Positive Feedback
+324,3080,Everything works perfectly.,Positive Feedback
+325,2982,An accessory was missing.,Order Fulfillment
+326,3825,I was charged an additional fee.,Billing
+327,983,The casing cracked during normal use.,Product Defect
+328,3671,Excellent product quality.,Positive Feedback
+329,1834,Tracking stopped updating.,Delivery
+330,3973,I am very satisfied with my purchase.,Positive Feedback
+331,724,I received a different colour.,Order Fulfillment
+332,4482,I am very satisfied with my purchase.,Positive Feedback
+333,2170,The product keeps switching off.,Product Defect
+334,4819,The power button is broken.,Product Defect
+335,70,I am very satisfied with my purchase.,Positive Feedback
+336,2333,Tracking stopped updating.,Delivery
+337,4067,I am very satisfied with my purchase.,Positive Feedback
+338,877,I would definitely purchase again.,Positive Feedback
+339,356,The power button is broken.,Product Defect
+340,1658,I am very satisfied with my purchase.,Positive Feedback
+341,797,My refund is still pending.,Billing
+342,3086,The casing cracked during normal use.,Product Defect
+343,3367,The product stopped working after two days.,Product Defect
+344,2379,The power button is broken.,Product Defect
+345,475,Excellent product quality.,Positive Feedback
+346,4166,The parcel arrived at the wrong address.,Delivery
+347,1567,My refund is still pending.,Billing
+348,235,The product stopped working after two days.,Product Defect
+349,4036,The product keeps switching off.,Product Defect
+350,4407,The courier never contacted me.,Delivery
+351,1160,The power button is broken.,Product Defect
+352,2964,I would definitely purchase again.,Positive Feedback
+353,2336,I would definitely purchase again.,Positive Feedback
+354,3274,It overheats within minutes.,Product Defect
+355,1542,I received the wrong product.,Order Fulfillment
+356,215,Delivery was postponed twice.,Delivery
+357,1951,Excellent product quality.,Positive Feedback
+358,4405,The power button is broken.,Product Defect
+359,2462,Part of my order was missing.,Order Fulfillment
+360,1450,Great value for money.,Positive Feedback
+361,1295,Excellent product quality.,Positive Feedback
+362,740,Everything works perfectly.,Positive Feedback
+363,3361,Everything works perfectly.,Positive Feedback
+364,4161,Everything works perfectly.,Positive Feedback
+365,1547,The invoice amount is incorrect.,Billing
+366,2602,My refund is still pending.,Billing
+367,3781,Delivery was postponed twice.,Delivery
+368,108,I would definitely purchase again.,Positive Feedback
+369,156,Everything works perfectly.,Positive Feedback
+370,2753,I am very satisfied with my purchase.,Positive Feedback
+371,4454,I received the wrong product.,Order Fulfillment
+372,1786,My refund is still pending.,Billing
+373,2550,Everything works perfectly.,Positive Feedback
+374,920,The casing cracked during normal use.,Product Defect
+375,1177,Part of my order was missing.,Order Fulfillment
+376,1892,My refund is still pending.,Billing
+377,3943,The power button is broken.,Product Defect
+378,765,I would definitely purchase again.,Positive Feedback
+379,4121,The casing cracked during normal use.,Product Defect
+380,1039,The parcel arrived at the wrong address.,Delivery
+381,560,I would definitely purchase again.,Positive Feedback
+382,1605,I would definitely purchase again.,Positive Feedback
+383,1152,I am very satisfied with my purchase.,Positive Feedback
+384,891,Tracking stopped updating.,Delivery
+385,4239,The courier never contacted me.,Delivery
+386,3597,The parcel arrived at the wrong address.,Delivery
+387,508,Part of my order was missing.,Order Fulfillment
+388,4770,Everything works perfectly.,Positive Feedback
+389,4087,Great value for money.,Positive Feedback
+390,1853,Excellent product quality.,Positive Feedback
+391,3863,My order arrived three days late.,Delivery
+392,167,I received a different colour.,Order Fulfillment
+393,2604,I would definitely purchase again.,Positive Feedback
+394,2323,I received the wrong product.,Order Fulfillment
+395,1552,I received a different colour.,Order Fulfillment
+396,890,It overheats within minutes.,Product Defect
+397,3970,Everything works perfectly.,Positive Feedback
+398,4938,Tracking stopped updating.,Delivery
+399,222,I would definitely purchase again.,Positive Feedback
+400,622,Everything works perfectly.,Positive Feedback
+401,4219,The casing cracked during normal use.,Product Defect
+402,264,I would definitely purchase again.,Positive Feedback
+403,4449,My order arrived three days late.,Delivery
+404,1075,It overheats within minutes.,Product Defect
+405,2078,The power button is broken.,Product Defect
+406,2340,Everything works perfectly.,Positive Feedback
+407,925,The product stopped working after two days.,Product Defect
+408,4974,I was charged an additional fee.,Billing
+409,4662,I am very satisfied with my purchase.,Positive Feedback
+410,419,Everything works perfectly.,Positive Feedback
+411,987,I was charged an additional fee.,Billing
+412,2936,Everything works perfectly.,Positive Feedback
+413,2689,The casing cracked during normal use.,Product Defect
+414,4603,It overheats within minutes.,Product Defect
+415,2747,Great value for money.,Positive Feedback
+416,430,The parcel arrived at the wrong address.,Delivery
+417,829,The box was empty.,Order Fulfillment
+418,1598,Great value for money.,Positive Feedback
+419,552,I received a different colour.,Order Fulfillment
+420,1587,Great value for money.,Positive Feedback
+421,1645,The product keeps switching off.,Product Defect
+422,4672,Delivery was postponed twice.,Delivery
+423,3051,The product stopped working after two days.,Product Defect
+424,2305,My order arrived three days late.,Delivery
+425,414,The courier never contacted me.,Delivery
+426,1858,Everything works perfectly.,Positive Feedback
+427,1140,Everything works perfectly.,Positive Feedback
+428,1296,I am very satisfied with my purchase.,Positive Feedback
+429,3358,I am very satisfied with my purchase.,Positive Feedback
+430,3938,The product keeps switching off.,Product Defect
+431,2425,Everything works perfectly.,Positive Feedback
+432,2292,The power button is broken.,Product Defect
+433,4918,The power button is broken.,Product Defect
+434,4685,I was charged an additional fee.,Billing
+435,1426,I would definitely purchase again.,Positive Feedback
+436,2219,The product stopped working after two days.,Product Defect
+437,210,The product keeps switching off.,Product Defect
+438,1131,My order arrived three days late.,Delivery
+439,780,Excellent product quality.,Positive Feedback
+440,4829,Great value for money.,Positive Feedback
+441,3024,I received a different colour.,Order Fulfillment
+442,1576,I received the wrong product.,Order Fulfillment
+443,2216,I am very satisfied with my purchase.,Positive Feedback
+444,3678,I am very satisfied with my purchase.,Positive Feedback
+445,1132,The box was empty.,Order Fulfillment
+446,1734,Everything works perfectly.,Positive Feedback
+447,3670,I would definitely purchase again.,Positive Feedback
+448,2754,I am very satisfied with my purchase.,Positive Feedback
+449,4614,I would definitely purchase again.,Positive Feedback
+450,2561,The invoice amount is incorrect.,Billing
+451,80,Great value for money.,Positive Feedback
+452,3166,Delivery was postponed twice.,Delivery
+453,2969,I would definitely purchase again.,Positive Feedback
+454,4115,I would definitely purchase again.,Positive Feedback
+455,2929,The product stopped working after two days.,Product Defect
+456,3700,Great value for money.,Positive Feedback
+457,2161,Great value for money.,Positive Feedback
+458,4862,I would definitely purchase again.,Positive Feedback
+459,4268,Tracking stopped updating.,Delivery
+460,184,My discount was not applied.,Billing
+461,4962,Great value for money.,Positive Feedback
+462,3539,Part of my order was missing.,Order Fulfillment
+463,3978,Great value for money.,Positive Feedback
+464,2935,I am very satisfied with my purchase.,Positive Feedback
+465,2854,I am very satisfied with my purchase.,Positive Feedback
+466,3504,I would definitely purchase again.,Positive Feedback
+467,4715,Great value for money.,Positive Feedback
+468,615,The parcel arrived at the wrong address.,Delivery
+469,4725,Tracking stopped updating.,Delivery
+470,1164,The box was empty.,Order Fulfillment
+471,4678,Excellent product quality.,Positive Feedback
+472,4565,Everything works perfectly.,Positive Feedback
+473,92,Great value for money.,Positive Feedback
+474,326,Everything works perfectly.,Positive Feedback
+475,3229,The parcel arrived at the wrong address.,Delivery
+476,4438,I would definitely purchase again.,Positive Feedback
+477,2963,Everything works perfectly.,Positive Feedback
+478,4337,It overheats within minutes.,Product Defect
+479,810,The casing cracked during normal use.,Product Defect
+480,796,I would definitely purchase again.,Positive Feedback
+481,592,My refund is still pending.,Billing
+482,4964,Everything works perfectly.,Positive Feedback
+483,136,Tracking stopped updating.,Delivery
+484,169,The courier never contacted me.,Delivery
+485,1322,The parcel arrived at the wrong address.,Delivery
+486,2211,Everything works perfectly.,Positive Feedback
+487,4094,I was charged an additional fee.,Billing
+488,660,I am very satisfied with my purchase.,Positive Feedback
+489,3040,The power button is broken.,Product Defect
+490,3492,My refund is still pending.,Billing
+491,2118,I was charged an additional fee.,Billing
+492,4568,The box was empty.,Order Fulfillment
+493,4295,The product stopped working after two days.,Product Defect
+494,4731,The product stopped working after two days.,Product Defect
+495,10,Everything works perfectly.,Positive Feedback
+496,596,The courier never contacted me.,Delivery
+497,2027,Excellent product quality.,Positive Feedback
+498,4429,The parcel arrived at the wrong address.,Delivery
+499,3698,Tracking stopped updating.,Delivery
+500,1922,Everything works perfectly.,Positive Feedback
+501,3225,Everything works perfectly.,Positive Feedback
+502,3154,The box was empty.,Order Fulfillment
+503,2428,Excellent product quality.,Positive Feedback
+504,4724,The product keeps switching off.,Product Defect
+505,3547,It overheats within minutes.,Product Defect
+506,3217,I would definitely purchase again.,Positive Feedback
+507,1663,My order arrived three days late.,Delivery
+508,4228,An accessory was missing.,Order Fulfillment
+509,4813,It overheats within minutes.,Product Defect
+510,347,The courier never contacted me.,Delivery
+511,4793,Everything works perfectly.,Positive Feedback
+512,1413,Great value for money.,Positive Feedback
+513,1437,I received a different colour.,Order Fulfillment
+514,3383,Excellent product quality.,Positive Feedback
+515,2716,Excellent product quality.,Positive Feedback
+516,1458,Tracking stopped updating.,Delivery
+517,2259,The parcel arrived at the wrong address.,Delivery
+518,203,I am very satisfied with my purchase.,Positive Feedback
+519,224,The power button is broken.,Product Defect
+520,454,Everything works perfectly.,Positive Feedback
+521,1888,Everything works perfectly.,Positive Feedback
+522,343,The courier never contacted me.,Delivery
+523,4620,Great value for money.,Positive Feedback
+524,186,Excellent product quality.,Positive Feedback
+525,1362,It overheats within minutes.,Product Defect
+526,3265,Everything works perfectly.,Positive Feedback
+527,3594,The casing cracked during normal use.,Product Defect
+528,3681,My order arrived three days late.,Delivery
+529,1883,Tracking stopped updating.,Delivery
+530,4323,Everything works perfectly.,Positive Feedback
+531,232,The parcel arrived at the wrong address.,Delivery
+532,3634,Tracking stopped updating.,Delivery
+533,96,Everything works perfectly.,Positive Feedback
+534,880,Excellent product quality.,Positive Feedback
+535,2060,I would definitely purchase again.,Positive Feedback
+536,4338,Part of my order was missing.,Order Fulfillment
+537,3219,Delivery was postponed twice.,Delivery
+538,4305,Great value for money.,Positive Feedback
+539,1996,Tracking stopped updating.,Delivery
+540,1653,I was charged an additional fee.,Billing
+541,3551,The parcel arrived at the wrong address.,Delivery
+542,199,The casing cracked during normal use.,Product Defect
+543,1795,I received a different colour.,Order Fulfillment
+544,479,Delivery was postponed twice.,Delivery
+545,4581,Everything works perfectly.,Positive Feedback
+546,3968,My order arrived three days late.,Delivery
+547,695,Great value for money.,Positive Feedback
+548,4253,I am very satisfied with my purchase.,Positive Feedback
+549,1247,I am very satisfied with my purchase.,Positive Feedback
+550,207,I would definitely purchase again.,Positive Feedback
+551,2401,Great value for money.,Positive Feedback
+552,3357,My order arrived three days late.,Delivery
+553,313,Excellent product quality.,Positive Feedback
+554,408,The parcel arrived at the wrong address.,Delivery
+555,3556,The power button is broken.,Product Defect
+556,301,The courier never contacted me.,Delivery
+557,3701,The invoice amount is incorrect.,Billing
+558,1498,The courier never contacted me.,Delivery
+559,4457,Tracking stopped updating.,Delivery
+560,887,My order arrived three days late.,Delivery
+561,2148,I am very satisfied with my purchase.,Positive Feedback
+562,1983,The product stopped working after two days.,Product Defect
+563,409,Everything works perfectly.,Positive Feedback
+564,3924,I was charged an additional fee.,Billing
+565,243,Everything works perfectly.,Positive Feedback
+566,3574,Delivery was postponed twice.,Delivery
+567,1224,The product stopped working after two days.,Product Defect
+568,3249,I received the wrong product.,Order Fulfillment
+569,2704,The courier never contacted me.,Delivery
+570,513,I am very satisfied with my purchase.,Positive Feedback
+571,2098,I am very satisfied with my purchase.,Positive Feedback
+572,611,Everything works perfectly.,Positive Feedback
+573,2980,Great value for money.,Positive Feedback
+574,4983,Everything works perfectly.,Positive Feedback
+575,2730,I was charged twice.,Billing
+576,1059,The product stopped working after two days.,Product Defect
+577,2187,Excellent product quality.,Positive Feedback
+578,446,Excellent product quality.,Positive Feedback
+579,2779,Excellent product quality.,Positive Feedback
+580,4760,I am very satisfied with my purchase.,Positive Feedback
+581,3844,I am very satisfied with my purchase.,Positive Feedback
+582,742,I would definitely purchase again.,Positive Feedback
+583,2398,I am very satisfied with my purchase.,Positive Feedback
+584,822,The power button is broken.,Product Defect
+585,3278,I was charged an additional fee.,Billing
+586,211,I would definitely purchase again.,Positive Feedback
+587,1393,I would definitely purchase again.,Positive Feedback
+588,3168,I am very satisfied with my purchase.,Positive Feedback
+589,352,The courier never contacted me.,Delivery
+590,4727,It overheats within minutes.,Product Defect
+591,1991,Great value for money.,Positive Feedback
+592,4252,I would definitely purchase again.,Positive Feedback
+593,1800,I would definitely purchase again.,Positive Feedback
+594,126,Excellent product quality.,Positive Feedback
+595,2682,I would definitely purchase again.,Positive Feedback
+596,1215,Excellent product quality.,Positive Feedback
+597,4520,Everything works perfectly.,Positive Feedback
+598,1206,Excellent product quality.,Positive Feedback
+599,3122,Great value for money.,Positive Feedback
+600,2035,The courier never contacted me.,Delivery
+601,4232,The courier never contacted me.,Delivery
+602,3735,I am very satisfied with my purchase.,Positive Feedback
+603,4991,Excellent product quality.,Positive Feedback
+604,3099,Everything works perfectly.,Positive Feedback
+605,2967,Excellent product quality.,Positive Feedback
+606,4742,I would definitely purchase again.,Positive Feedback
+607,3918,Great value for money.,Positive Feedback
+608,4722,The product keeps switching off.,Product Defect
+609,793,I would definitely purchase again.,Positive Feedback
+610,1557,I would definitely purchase again.,Positive Feedback
+611,4823,Excellent product quality.,Positive Feedback
+612,4478,The casing cracked during normal use.,Product Defect
+613,500,Great value for money.,Positive Feedback
+614,3997,It overheats within minutes.,Product Defect
+615,4696,The casing cracked during normal use.,Product Defect
+616,694,Excellent product quality.,Positive Feedback
+617,670,Excellent product quality.,Positive Feedback
+618,854,Great value for money.,Positive Feedback
+619,1765,I would definitely purchase again.,Positive Feedback
+620,1150,The courier never contacted me.,Delivery
+621,3408,Everything works perfectly.,Positive Feedback
+622,4629,The product keeps switching off.,Product Defect
+623,282,Part of my order was missing.,Order Fulfillment
+624,4245,The casing cracked during normal use.,Product Defect
+625,568,Great value for money.,Positive Feedback
+626,1936,Excellent product quality.,Positive Feedback
+627,4815,I am very satisfied with my purchase.,Positive Feedback
+628,1125,Great value for money.,Positive Feedback
+629,882,The courier never contacted me.,Delivery
+630,2548,Excellent product quality.,Positive Feedback
+631,4625,The invoice amount is incorrect.,Billing
+632,2739,Everything works perfectly.,Positive Feedback
+633,2178,I am very satisfied with my purchase.,Positive Feedback
+634,666,My refund is still pending.,Billing
+635,2359,I would definitely purchase again.,Positive Feedback
+636,4501,My discount was not applied.,Billing
+637,2434,I would definitely purchase again.,Positive Feedback
+638,4619,The parcel arrived at the wrong address.,Delivery
+639,472,I am very satisfied with my purchase.,Positive Feedback
+640,3790,Delivery was postponed twice.,Delivery
+641,549,Great value for money.,Positive Feedback
+642,390,I was charged an additional fee.,Billing
+643,3962,Everything works perfectly.,Positive Feedback
+644,1848,Tracking stopped updating.,Delivery
+645,4393,Everything works perfectly.,Positive Feedback
+646,3890,Great value for money.,Positive Feedback
+647,3833,Excellent product quality.,Positive Feedback
+648,4589,Delivery was postponed twice.,Delivery
+649,1149,Delivery was postponed twice.,Delivery
+650,1308,Excellent product quality.,Positive Feedback
+651,3620,Delivery was postponed twice.,Delivery
+652,4795,Part of my order was missing.,Order Fulfillment
+653,3067,I received the wrong product.,Order Fulfillment
+654,1304,Great value for money.,Positive Feedback
+655,1811,I am very satisfied with my purchase.,Positive Feedback
+656,753,The product keeps switching off.,Product Defect
+657,1104,I would definitely purchase again.,Positive Feedback
+658,4209,Everything works perfectly.,Positive Feedback
+659,1076,Excellent product quality.,Positive Feedback
+660,2488,Tracking stopped updating.,Delivery
+661,2971,I received a different colour.,Order Fulfillment
+662,3241,Great value for money.,Positive Feedback
+663,1784,My order arrived three days late.,Delivery
+664,395,Everything works perfectly.,Positive Feedback
+665,4103,I am very satisfied with my purchase.,Positive Feedback
+666,1397,The courier never contacted me.,Delivery
+667,1656,The invoice amount is incorrect.,Billing
+668,4513,The power button is broken.,Product Defect
+669,1344,The invoice amount is incorrect.,Billing
+670,939,Everything works perfectly.,Positive Feedback
+671,3928,Excellent product quality.,Positive Feedback
+672,1642,I would definitely purchase again.,Positive Feedback
+673,3955,Great value for money.,Positive Feedback
+674,2912,Excellent product quality.,Positive Feedback
+675,2686,Excellent product quality.,Positive Feedback
+676,3975,I was charged twice.,Billing
+677,2623,My refund is still pending.,Billing
+678,370,Tracking stopped updating.,Delivery
+679,2907,I am very satisfied with my purchase.,Positive Feedback
+680,1878,I was charged twice.,Billing
+681,1232,The product stopped working after two days.,Product Defect
+682,3533,Great value for money.,Positive Feedback
+683,3336,Excellent product quality.,Positive Feedback
+684,1697,I was charged an additional fee.,Billing
+685,2450,The power button is broken.,Product Defect
+686,2979,The power button is broken.,Product Defect
+687,4263,Excellent product quality.,Positive Feedback
+688,4688,My order arrived three days late.,Delivery
+689,2765,I would definitely purchase again.,Positive Feedback
+690,3802,It overheats within minutes.,Product Defect
+691,654,I am very satisfied with my purchase.,Positive Feedback
+692,978,Great value for money.,Positive Feedback
+693,3602,Excellent product quality.,Positive Feedback
+694,1871,I was charged twice.,Billing
+695,1370,I would definitely purchase again.,Positive Feedback
+696,3724,Everything works perfectly.,Positive Feedback
+697,1631,Great value for money.,Positive Feedback
+698,503,I am very satisfied with my purchase.,Positive Feedback
+699,924,Everything works perfectly.,Positive Feedback
+700,1184,Everything works perfectly.,Positive Feedback
+701,3813,I would definitely purchase again.,Positive Feedback
+702,1481,Tracking stopped updating.,Delivery
+703,16,The courier never contacted me.,Delivery
+704,2851,My order arrived three days late.,Delivery
+705,3552,The casing cracked during normal use.,Product Defect
+706,3109,My order arrived three days late.,Delivery
+707,1638,The casing cracked during normal use.,Product Defect
+708,3410,I would definitely purchase again.,Positive Feedback
+709,400,My order arrived three days late.,Delivery
+710,2485,Excellent product quality.,Positive Feedback
+711,4766,I would definitely purchase again.,Positive Feedback
+712,2337,The box was empty.,Order Fulfillment
+713,3441,The product keeps switching off.,Product Defect
+714,986,The product keeps switching off.,Product Defect
+715,3811,I would definitely purchase again.,Positive Feedback
+716,4909,Everything works perfectly.,Positive Feedback
+717,629,Great value for money.,Positive Feedback
+718,2362,My discount was not applied.,Billing
+719,1578,Great value for money.,Positive Feedback
+720,3177,Great value for money.,Positive Feedback
+721,2613,Everything works perfectly.,Positive Feedback
+722,4289,It overheats within minutes.,Product Defect
+723,1930,I would definitely purchase again.,Positive Feedback
+724,1001,Delivery was postponed twice.,Delivery
+725,545,I am very satisfied with my purchase.,Positive Feedback
+726,4199,The invoice amount is incorrect.,Billing
+727,2252,I am very satisfied with my purchase.,Positive Feedback
+728,1346,I am very satisfied with my purchase.,Positive Feedback
+729,4310,The product stopped working after two days.,Product Defect
+730,997,I would definitely purchase again.,Positive Feedback
+731,4005,I am very satisfied with my purchase.,Positive Feedback
+732,1244,Great value for money.,Positive Feedback
+733,3401,The courier never contacted me.,Delivery
+734,2818,It overheats within minutes.,Product Defect
+735,561,The casing cracked during normal use.,Product Defect
+736,437,The product keeps switching off.,Product Defect
+737,1349,Tracking stopped updating.,Delivery
+738,1504,I received a different colour.,Order Fulfillment
+739,2324,I received a different colour.,Order Fulfillment
+740,4066,I would definitely purchase again.,Positive Feedback
+741,2870,The parcel arrived at the wrong address.,Delivery
+742,2961,Great value for money.,Positive Feedback
+743,2962,I was charged an additional fee.,Billing
+744,1829,I am very satisfied with my purchase.,Positive Feedback
+745,4004,Delivery was postponed twice.,Delivery
+746,3836,I was charged twice.,Billing
+747,2202,I am very satisfied with my purchase.,Positive Feedback
+748,1230,Everything works perfectly.,Positive Feedback
+749,4627,I would definitely purchase again.,Positive Feedback
+750,910,It overheats within minutes.,Product Defect
+751,480,I am very satisfied with my purchase.,Positive Feedback
+752,2869,I received the wrong product.,Order Fulfillment
+753,1700,Excellent product quality.,Positive Feedback
+754,1096,Great value for money.,Positive Feedback
+755,4387,Excellent product quality.,Positive Feedback
+756,2310,It overheats within minutes.,Product Defect
+757,1423,The product stopped working after two days.,Product Defect
+758,2821,Delivery was postponed twice.,Delivery
+759,4741,Tracking stopped updating.,Delivery
+760,2576,I was charged an additional fee.,Billing
+761,1302,I would definitely purchase again.,Positive Feedback
+762,4869,The box was empty.,Order Fulfillment
+763,4933,My discount was not applied.,Billing
+764,1970,My refund is still pending.,Billing
+765,3260,The casing cracked during normal use.,Product Defect
+766,1849,Everything works perfectly.,Positive Feedback
+767,2301,My order arrived three days late.,Delivery
+768,2713,Great value for money.,Positive Feedback
+769,2771,The power button is broken.,Product Defect
+770,3858,I would definitely purchase again.,Positive Feedback
+771,712,I am very satisfied with my purchase.,Positive Feedback
+772,1102,I would definitely purchase again.,Positive Feedback
+773,3302,Excellent product quality.,Positive Feedback
+774,4285,My order arrived three days late.,Delivery
+775,1236,Great value for money.,Positive Feedback
+776,1774,It overheats within minutes.,Product Defect
+777,2591,Everything works perfectly.,Positive Feedback
+778,3941,I was charged an additional fee.,Billing
+779,957,I would definitely purchase again.,Positive Feedback
+780,368,Excellent product quality.,Positive Feedback
+781,4258,I would definitely purchase again.,Positive Feedback
+782,3405,Everything works perfectly.,Positive Feedback
+783,1660,Excellent product quality.,Positive Feedback
+784,4017,I am very satisfied with my purchase.,Positive Feedback
+785,250,The parcel arrived at the wrong address.,Delivery
+786,4584,Everything works perfectly.,Positive Feedback
+787,1123,I am very satisfied with my purchase.,Positive Feedback
+788,2645,I am very satisfied with my purchase.,Positive Feedback
+789,2376,Everything works perfectly.,Positive Feedback
+790,2775,I would definitely purchase again.,Positive Feedback
+791,4428,I am very satisfied with my purchase.,Positive Feedback
+792,1563,The power button is broken.,Product Defect
+793,1290,The power button is broken.,Product Defect
+794,833,Great value for money.,Positive Feedback
+795,575,The product stopped working after two days.,Product Defect
+796,3638,Everything works perfectly.,Positive Feedback
+797,36,Delivery was postponed twice.,Delivery
+798,3699,The product stopped working after two days.,Product Defect
+799,4450,I would definitely purchase again.,Positive Feedback
+800,2693,The product keeps switching off.,Product Defect
+801,3979,Great value for money.,Positive Feedback
+802,2469,Everything works perfectly.,Positive Feedback
+803,3725,The product keeps switching off.,Product Defect
+804,3849,Delivery was postponed twice.,Delivery
+805,820,The box was empty.,Order Fulfillment
+806,809,I received the wrong product.,Order Fulfillment
+807,2145,Everything works perfectly.,Positive Feedback
+808,4528,An accessory was missing.,Order Fulfillment
+809,4122,The parcel arrived at the wrong address.,Delivery
+810,3032,Excellent product quality.,Positive Feedback
+811,2321,I am very satisfied with my purchase.,Positive Feedback
+812,873,I would definitely purchase again.,Positive Feedback
+813,1031,The casing cracked during normal use.,Product Defect
+814,4110,I am very satisfied with my purchase.,Positive Feedback
+815,1607,I would definitely purchase again.,Positive Feedback
+816,1559,Part of my order was missing.,Order Fulfillment
+817,4871,The parcel arrived at the wrong address.,Delivery
+818,862,Everything works perfectly.,Positive Feedback
+819,1637,Tracking stopped updating.,Delivery
+820,3914,I am very satisfied with my purchase.,Positive Feedback
+821,252,I am very satisfied with my purchase.,Positive Feedback
+822,4372,Great value for money.,Positive Feedback
+823,4953,Great value for money.,Positive Feedback
+824,4108,Everything works perfectly.,Positive Feedback
+825,452,Excellent product quality.,Positive Feedback
+826,188,Everything works perfectly.,Positive Feedback
+827,2966,Everything works perfectly.,Positive Feedback
+828,3444,Tracking stopped updating.,Delivery
+829,3577,I am very satisfied with my purchase.,Positive Feedback
+830,2481,The courier never contacted me.,Delivery
+831,2343,It overheats within minutes.,Product Defect
+832,1585,It overheats within minutes.,Product Defect
+833,1146,Great value for money.,Positive Feedback
+834,1924,I would definitely purchase again.,Positive Feedback
+835,3131,The parcel arrived at the wrong address.,Delivery
+836,4687,Everything works perfectly.,Positive Feedback
+837,3433,My refund is still pending.,Billing
+838,2727,I am very satisfied with my purchase.,Positive Feedback
+839,1967,Delivery was postponed twice.,Delivery
+840,2991,Everything works perfectly.,Positive Feedback
+841,748,Excellent product quality.,Positive Feedback
+842,2234,Excellent product quality.,Positive Feedback
+843,1792,The power button is broken.,Product Defect
+844,3126,Great value for money.,Positive Feedback
+845,4248,I would definitely purchase again.,Positive Feedback
+846,3763,Delivery was postponed twice.,Delivery
+847,49,I would definitely purchase again.,Positive Feedback
+848,625,It overheats within minutes.,Product Defect
+849,2577,I would definitely purchase again.,Positive Feedback
+850,3806,Great value for money.,Positive Feedback
+851,3965,Great value for money.,Positive Feedback
+852,1666,The casing cracked during normal use.,Product Defect
+853,3800,The casing cracked during normal use.,Product Defect
+854,4686,Excellent product quality.,Positive Feedback
+855,2696,The product keeps switching off.,Product Defect
+856,4697,The product keeps switching off.,Product Defect
+857,279,My discount was not applied.,Billing
+858,3723,The product keeps switching off.,Product Defect
+859,1977,I would definitely purchase again.,Positive Feedback
+860,4911,Everything works perfectly.,Positive Feedback
+861,2703,My refund is still pending.,Billing
+862,967,I was charged an additional fee.,Billing
+863,3921,An accessory was missing.,Order Fulfillment
+864,4533,Great value for money.,Positive Feedback
+865,2241,Tracking stopped updating.,Delivery
+866,363,Excellent product quality.,Positive Feedback
+867,2724,I am very satisfied with my purchase.,Positive Feedback
+868,3872,I would definitely purchase again.,Positive Feedback
+869,3006,The parcel arrived at the wrong address.,Delivery
+870,883,Great value for money.,Positive Feedback
+871,2568,The product keeps switching off.,Product Defect
+872,1066,I am very satisfied with my purchase.,Positive Feedback
+873,1516,The casing cracked during normal use.,Product Defect
+874,3351,Delivery was postponed twice.,Delivery
+875,2952,Excellent product quality.,Positive Feedback
+876,3717,I was charged twice.,Billing
+877,2624,My order arrived three days late.,Delivery
+878,688,The parcel arrived at the wrong address.,Delivery
+879,4014,Tracking stopped updating.,Delivery
+880,3114,Excellent product quality.,Positive Feedback
+881,2925,My refund is still pending.,Billing
+882,3532,Everything works perfectly.,Positive Feedback
+883,366,Everything works perfectly.,Positive Feedback
+884,1726,Excellent product quality.,Positive Feedback
+885,584,The casing cracked during normal use.,Product Defect
+886,4106,Excellent product quality.,Positive Feedback
+887,112,The parcel arrived at the wrong address.,Delivery
+888,3535,Excellent product quality.,Positive Feedback
+889,4645,Everything works perfectly.,Positive Feedback
+890,1389,Great value for money.,Positive Feedback
+891,2578,I would definitely purchase again.,Positive Feedback
+892,2701,The parcel arrived at the wrong address.,Delivery
+893,3309,Excellent product quality.,Positive Feedback
+894,2083,My discount was not applied.,Billing
+895,3077,The product stopped working after two days.,Product Defect
+896,1619,Part of my order was missing.,Order Fulfillment
+897,2387,Everything works perfectly.,Positive Feedback
+898,728,I am very satisfied with my purchase.,Positive Feedback
+899,550,The power button is broken.,Product Defect
+900,4485,I would definitely purchase again.,Positive Feedback
+901,393,Excellent product quality.,Positive Feedback
+902,4811,The courier never contacted me.,Delivery
+903,2965,Everything works perfectly.,Positive Feedback
+904,2099,It overheats within minutes.,Product Defect
+905,4989,The power button is broken.,Product Defect
+906,556,The parcel arrived at the wrong address.,Delivery
+907,4275,I would definitely purchase again.,Positive Feedback
+908,889,I am very satisfied with my purchase.,Positive Feedback
+909,3291,Great value for money.,Positive Feedback
+910,2941,Everything works perfectly.,Positive Feedback
+911,4683,Tracking stopped updating.,Delivery
+912,4656,My discount was not applied.,Billing
+913,2648,I am very satisfied with my purchase.,Positive Feedback
+914,1386,Everything works perfectly.,Positive Feedback
+915,673,Excellent product quality.,Positive Feedback
+916,2456,Tracking stopped updating.,Delivery
+917,1333,I was charged an additional fee.,Billing
+918,4587,Delivery was postponed twice.,Delivery
+919,4692,I am very satisfied with my purchase.,Positive Feedback
+920,4250,I am very satisfied with my purchase.,Positive Feedback
+921,3753,Everything works perfectly.,Positive Feedback
+922,2072,The parcel arrived at the wrong address.,Delivery
+923,113,The box was empty.,Order Fulfillment
+924,14,Part of my order was missing.,Order Fulfillment
+925,2249,I would definitely purchase again.,Positive Feedback
+926,3521,I received the wrong product.,Order Fulfillment
+927,4447,The parcel arrived at the wrong address.,Delivery
+928,1740,I was charged an additional fee.,Billing
+929,192,Great value for money.,Positive Feedback
+930,3771,Everything works perfectly.,Positive Feedback
+931,4145,I would definitely purchase again.,Positive Feedback
+932,4853,My refund is still pending.,Billing
+933,1758,I am very satisfied with my purchase.,Positive Feedback
+934,2876,Everything works perfectly.,Positive Feedback
+935,4312,The product keeps switching off.,Product Defect
+936,238,Delivery was postponed twice.,Delivery
+937,1265,The product keeps switching off.,Product Defect
+938,3331,I received a different colour.,Order Fulfillment
+939,2023,Great value for money.,Positive Feedback
+940,1459,Great value for money.,Positive Feedback
+941,764,I would definitely purchase again.,Positive Feedback
+942,628,Everything works perfectly.,Positive Feedback
+943,2778,The box was empty.,Order Fulfillment
+944,2710,Great value for money.,Positive Feedback
+945,1855,Excellent product quality.,Positive Feedback
+946,1155,My refund is still pending.,Billing
+947,1170,The product keeps switching off.,Product Defect
+948,4855,Great value for money.,Positive Feedback
+949,2632,I am very satisfied with my purchase.,Positive Feedback
+950,1090,It overheats within minutes.,Product Defect
+951,2683,The product keeps switching off.,Product Defect
+952,3581,The product stopped working after two days.,Product Defect
+953,3364,Great value for money.,Positive Feedback
+954,1284,I would definitely purchase again.,Positive Feedback
+955,2152,Great value for money.,Positive Feedback
+956,4362,I would definitely purchase again.,Positive Feedback
+957,4864,The product stopped working after two days.,Product Defect
+958,686,It overheats within minutes.,Product Defect
+959,638,I was charged twice.,Billing
+960,2356,Everything works perfectly.,Positive Feedback
+961,719,Great value for money.,Positive Feedback
+962,4341,The power button is broken.,Product Defect
+963,174,The casing cracked during normal use.,Product Defect
+964,913,I received a different colour.,Order Fulfillment
+965,977,I am very satisfied with my purchase.,Positive Feedback
+966,4607,Excellent product quality.,Positive Feedback
+967,4521,The casing cracked during normal use.,Product Defect
+968,2432,Part of my order was missing.,Order Fulfillment
+969,3081,Tracking stopped updating.,Delivery
+970,1918,Excellent product quality.,Positive Feedback
+971,897,Everything works perfectly.,Positive Feedback
+972,2879,It overheats within minutes.,Product Defect
+973,1281,My order arrived three days late.,Delivery
+974,2136,Everything works perfectly.,Positive Feedback
+975,328,It overheats within minutes.,Product Defect
+976,1135,Great value for money.,Positive Feedback
+977,107,The courier never contacted me.,Delivery
+978,4024,Part of my order was missing.,Order Fulfillment
+979,1586,The casing cracked during normal use.,Product Defect
+980,5000,I would definitely purchase again.,Positive Feedback
+981,266,An accessory was missing.,Order Fulfillment
+982,1475,Everything works perfectly.,Positive Feedback
+983,3041,Everything works perfectly.,Positive Feedback
+984,1825,The product keeps switching off.,Product Defect
+985,2937,Excellent product quality.,Positive Feedback
+986,3881,The power button is broken.,Product Defect
+987,1352,I am very satisfied with my purchase.,Positive Feedback
+988,2423,I would definitely purchase again.,Positive Feedback
+989,392,Great value for money.,Positive Feedback
+990,837,The parcel arrived at the wrong address.,Delivery
+991,3059,My order arrived three days late.,Delivery
+992,323,I would definitely purchase again.,Positive Feedback
+993,1142,I was charged twice.,Billing
+994,2052,My order arrived three days late.,Delivery
+995,2581,Delivery was postponed twice.,Delivery
+996,3951,The product keeps switching off.,Product Defect
+997,517,Excellent product quality.,Positive Feedback
+998,4708,I would definitely purchase again.,Positive Feedback
+999,3550,My discount was not applied.,Billing
+1000,4381,I was charged an additional fee.,Billing
+1001,1928,The product keeps switching off.,Product Defect
+1002,1731,Everything works perfectly.,Positive Feedback
+1003,1652,The power button is broken.,Product Defect
+1004,33,Excellent product quality.,Positive Feedback
+1005,3808,The box was empty.,Order Fulfillment
+1006,3967,It overheats within minutes.,Product Defect
+1007,4608,Great value for money.,Positive Feedback
+1008,59,The product keeps switching off.,Product Defect
+1009,965,I am very satisfied with my purchase.,Positive Feedback
+1010,1402,Excellent product quality.,Positive Feedback
+1011,195,Great value for money.,Positive Feedback
+1012,4695,I am very satisfied with my purchase.,Positive Feedback
+1013,970,An accessory was missing.,Order Fulfillment
+1014,2547,Excellent product quality.,Positive Feedback
+1015,2019,I would definitely purchase again.,Positive Feedback
+1016,4882,Everything works perfectly.,Positive Feedback
+1017,3930,Excellent product quality.,Positive Feedback
+1018,1429,I would definitely purchase again.,Positive Feedback
+1019,4348,Excellent product quality.,Positive Feedback
+1020,2817,I would definitely purchase again.,Positive Feedback
+1021,84,The product keeps switching off.,Product Defect
+1022,495,I am very satisfied with my purchase.,Positive Feedback
+1023,4474,An accessory was missing.,Order Fulfillment
+1024,3389,The product keeps switching off.,Product Defect
+1025,4009,The casing cracked during normal use.,Product Defect
+1026,4360,I would definitely purchase again.,Positive Feedback
+1027,34,Excellent product quality.,Positive Feedback
+1028,4079,I am very satisfied with my purchase.,Positive Feedback
+1029,3873,I am very satisfied with my purchase.,Positive Feedback
+1030,483,I would definitely purchase again.,Positive Feedback
+1031,1002,Great value for money.,Positive Feedback
+1032,4622,I would definitely purchase again.,Positive Feedback
+1033,4477,Excellent product quality.,Positive Feedback
+1034,1933,Excellent product quality.,Positive Feedback
+1035,1216,Everything works perfectly.,Positive Feedback
+1036,993,Great value for money.,Positive Feedback
+1037,2862,My order arrived three days late.,Delivery
+1038,3473,Great value for money.,Positive Feedback
+1039,2930,My order arrived three days late.,Delivery
+1040,202,I would definitely purchase again.,Positive Feedback
+1041,1535,The casing cracked during normal use.,Product Defect
+1042,3308,Great value for money.,Positive Feedback
+1043,359,It overheats within minutes.,Product Defect
+1044,2071,I am very satisfied with my purchase.,Positive Feedback
+1045,1760,I am very satisfied with my purchase.,Positive Feedback
+1046,2513,It overheats within minutes.,Product Defect
+1047,4585,Everything works perfectly.,Positive Feedback
+1048,1583,Great value for money.,Positive Feedback
+1049,50,Excellent product quality.,Positive Feedback
+1050,4875,Great value for money.,Positive Feedback
+1051,1390,Everything works perfectly.,Positive Feedback
+1052,3232,The product stopped working after two days.,Product Defect
+1053,2112,I am very satisfied with my purchase.,Positive Feedback
+1054,881,Delivery was postponed twice.,Delivery
+1055,2194,I would definitely purchase again.,Positive Feedback
+1056,1183,The product keeps switching off.,Product Defect
+1057,1989,Great value for money.,Positive Feedback
+1058,284,The product stopped working after two days.,Product Defect
+1059,3189,Part of my order was missing.,Order Fulfillment
+1060,1958,I was charged an additional fee.,Billing
+1061,716,Great value for money.,Positive Feedback
+1062,3948,Great value for money.,Positive Feedback
+1063,1309,I would definitely purchase again.,Positive Feedback
+1064,4899,I would definitely purchase again.,Positive Feedback
+1065,3421,I would definitely purchase again.,Positive Feedback
+1066,2670,The power button is broken.,Product Defect
+1067,2232,Excellent product quality.,Positive Feedback
+1068,1307,Great value for money.,Positive Feedback
+1069,2041,The box was empty.,Order Fulfillment
+1070,3255,The casing cracked during normal use.,Product Defect
+1071,293,Excellent product quality.,Positive Feedback
+1072,3323,Tracking stopped updating.,Delivery
+1073,65,My order arrived three days late.,Delivery
+1074,2751,I would definitely purchase again.,Positive Feedback
+1075,1521,I would definitely purchase again.,Positive Feedback
+1076,1364,An accessory was missing.,Order Fulfillment
+1077,1330,The casing cracked during normal use.,Product Defect
+1078,4702,I am very satisfied with my purchase.,Positive Feedback
+1079,1932,Great value for money.,Positive Feedback
+1080,755,Everything works perfectly.,Positive Feedback
+1081,2605,I was charged twice.,Billing
+1082,2043,Excellent product quality.,Positive Feedback
+1083,2603,Part of my order was missing.,Order Fulfillment
+1084,320,Tracking stopped updating.,Delivery
+1085,3352,The product stopped working after two days.,Product Defect
+1086,2789,Everything works perfectly.,Positive Feedback
+1087,2738,The power button is broken.,Product Defect
+1088,1318,The courier never contacted me.,Delivery
+1089,1234,I would definitely purchase again.,Positive Feedback
+1090,1593,I was charged twice.,Billing
+1091,812,Great value for money.,Positive Feedback
+1092,1327,Tracking stopped updating.,Delivery
+1093,4092,My order arrived three days late.,Delivery
+1094,2091,I would definitely purchase again.,Positive Feedback
+1095,2535,My order arrived three days late.,Delivery
+1096,4267,Everything works perfectly.,Positive Feedback
+1097,1180,I am very satisfied with my purchase.,Positive Feedback
+1098,1937,Excellent product quality.,Positive Feedback
+1099,1283,I was charged twice.,Billing
+1100,1938,Excellent product quality.,Positive Feedback
+1101,1492,Excellent product quality.,Positive Feedback
+1102,2813,Great value for money.,Positive Feedback
+1103,3560,The invoice amount is incorrect.,Billing
+1104,3069,I am very satisfied with my purchase.,Positive Feedback
+1105,553,Great value for money.,Positive Feedback
+1106,4152,I received a different colour.,Order Fulfillment
+1107,4196,I am very satisfied with my purchase.,Positive Feedback
+1108,2334,I would definitely purchase again.,Positive Feedback
+1109,2016,I am very satisfied with my purchase.,Positive Feedback
+1110,2472,It overheats within minutes.,Product Defect
+1111,3887,Great value for money.,Positive Feedback
+1112,1127,The product stopped working after two days.,Product Defect
+1113,2545,I received the wrong product.,Order Fulfillment
+1114,4884,Everything works perfectly.,Positive Feedback
+1115,1503,The courier never contacted me.,Delivery
+1116,4019,I am very satisfied with my purchase.,Positive Feedback
+1117,736,The box was empty.,Order Fulfillment
+1118,3565,I would definitely purchase again.,Positive Feedback
+1119,4830,I was charged twice.,Billing
+1120,1122,I am very satisfied with my purchase.,Positive Feedback
+1121,3197,Great value for money.,Positive Feedback
+1122,2090,Everything works perfectly.,Positive Feedback
+1123,3840,I would definitely purchase again.,Positive Feedback
+1124,2162,Excellent product quality.,Positive Feedback
+1125,2040,The invoice amount is incorrect.,Billing
+1126,272,I am very satisfied with my purchase.,Positive Feedback
+1127,296,The parcel arrived at the wrong address.,Delivery
+1128,1231,Delivery was postponed twice.,Delivery
+1129,72,I would definitely purchase again.,Positive Feedback
+1130,3646,The invoice amount is incorrect.,Billing
+1131,1732,The casing cracked during normal use.,Product Defect
+1132,2524,Excellent product quality.,Positive Feedback
+1133,2741,Great value for money.,Positive Feedback
+1134,4383,Tracking stopped updating.,Delivery
+1135,4713,Great value for money.,Positive Feedback
+1136,1895,Excellent product quality.,Positive Feedback
+1137,1569,Great value for money.,Positive Feedback
+1138,1277,I would definitely purchase again.,Positive Feedback
+1139,116,Great value for money.,Positive Feedback
+1140,4224,The invoice amount is incorrect.,Billing
+1141,4084,Tracking stopped updating.,Delivery
+1142,564,Delivery was postponed twice.,Delivery
+1143,3658,Great value for money.,Positive Feedback
+1144,4927,The invoice amount is incorrect.,Billing
+1145,2183,I am very satisfied with my purchase.,Positive Feedback
+1146,949,The box was empty.,Order Fulfillment
+1147,4332,Excellent product quality.,Positive Feedback
+1148,998,I would definitely purchase again.,Positive Feedback
+1149,1640,I am very satisfied with my purchase.,Positive Feedback
+1150,917,Everything works perfectly.,Positive Feedback
+1151,398,The box was empty.,Order Fulfillment
+1152,4417,My discount was not applied.,Billing
+1153,334,Everything works perfectly.,Positive Feedback
+1154,1106,The casing cracked during normal use.,Product Defect
+1155,2709,Great value for money.,Positive Feedback
+1156,4631,I was charged twice.,Billing
+1157,1452,The parcel arrived at the wrong address.,Delivery
+1158,839,Great value for money.,Positive Feedback
+1159,1427,I am very satisfied with my purchase.,Positive Feedback
+1160,1581,Everything works perfectly.,Positive Feedback
+1161,3946,Excellent product quality.,Positive Feedback
+1162,4647,Great value for money.,Positive Feedback
+1163,1804,Great value for money.,Positive Feedback
+1164,3608,The box was empty.,Order Fulfillment
+1165,4226,Great value for money.,Positive Feedback
+1166,1887,Everything works perfectly.,Positive Feedback
+1167,3036,Great value for money.,Positive Feedback
+1168,2621,Excellent product quality.,Positive Feedback
+1169,3256,An accessory was missing.,Order Fulfillment
+1170,121,The casing cracked during normal use.,Product Defect
+1171,1973,My discount was not applied.,Billing
+1172,3128,Everything works perfectly.,Positive Feedback
+1173,67,Tracking stopped updating.,Delivery
+1174,88,My refund is still pending.,Billing
+1175,4172,I was charged twice.,Billing
+1176,410,Everything works perfectly.,Positive Feedback
+1177,1634,The box was empty.,Order Fulfillment
+1178,864,Excellent product quality.,Positive Feedback
+1179,1606,I received the wrong product.,Order Fulfillment
+1180,4030,I am very satisfied with my purchase.,Positive Feedback
+1181,1601,Everything works perfectly.,Positive Feedback
+1182,4946,An accessory was missing.,Order Fulfillment
+1183,3215,Great value for money.,Positive Feedback
+1184,1310,Excellent product quality.,Positive Feedback
+1185,3961,I am very satisfied with my purchase.,Positive Feedback
+1186,2633,The product keeps switching off.,Product Defect
+1187,2056,Excellent product quality.,Positive Feedback
+1188,3314,Tracking stopped updating.,Delivery
+1189,1000,Great value for money.,Positive Feedback
+1190,138,Great value for money.,Positive Feedback
+1191,1479,I was charged an additional fee.,Billing
+1192,3133,Great value for money.,Positive Feedback
+1193,3170,I am very satisfied with my purchase.,Positive Feedback
+1194,1299,Everything works perfectly.,Positive Feedback
+1195,3159,I am very satisfied with my purchase.,Positive Feedback
+1196,2011,The product keeps switching off.,Product Defect
+1197,490,Everything works perfectly.,Positive Feedback
+1198,1945,I received the wrong product.,Order Fulfillment
+1199,3191,I would definitely purchase again.,Positive Feedback
+1200,3906,I was charged twice.,Billing
