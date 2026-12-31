@@ -1,38 +1,59 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retail Intelligence Desk</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RetailAI</title>
 <style>
-:root{--ink:#10302f;--teal:#0f5c5a;--paper:#f3f7f6;--card:#fff;--sun:#f2b134;--line:#d5e2e0}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Figtree,sans-serif}
-h1,h2,b.n{font-family:'Bricolage Grotesque',sans-serif;margin:0}
-header{background:var(--teal);color:#fff;padding:26px 5vw}header h1{font-size:2rem}
-main{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;padding:24px 5vw}@media(max-width:850px){main{grid-template-columns:1fr}}
-section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:20px}
-.k{display:flex;flex-wrap:wrap;gap:28px}b.n{display:block;font-size:1.5rem}
-.r{display:grid;grid-template-columns:130px 1fr 90px;gap:10px;margin:6px 0;align-items:center}.r i{display:block;height:12px;background:var(--teal);border-radius:3px}.r span:last-child{text-align:right}
-button,input{font:inherit;border-radius:8px;border:1px solid var(--line);padding:9px 12px}button{cursor:pointer;background:#fff;color:var(--ink)}
-button.go{background:var(--sun);border-color:var(--sun);font-weight:600}input{flex:1;min-width:0}form{display:flex;gap:8px}
-#log{max-height:520px;overflow:auto;margin:12px 0}.q{font-weight:600;margin-top:16px}.a{white-space:pre-wrap;border-left:4px solid var(--sun);padding-left:12px}
-.t{color:var(--teal);font-size:.85rem}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}a{color:var(--teal);font-weight:600}
+:root{--bg:#f1f3f9;--fg:#17203a;--card:#fff;--ac:#3f5bd9;--line:#dde2ee}
+.dark{--bg:#0b1020;--fg:#eef1fa;--card:#151d35;--ac:#8b9dff;--line:#2c365a;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 "Segoe UI",Arial,sans-serif;transition:background .3s}
+nav{position:fixed;inset:0 auto 0 0;width:200px;background:#111a33;padding:20px 12px;display:flex;flex-direction:column;gap:6px}
+nav b{color:#fff;font-size:22px;padding:0 12px 12px}nav a,nav button{color:#fff;text-decoration:none;padding:10px 12px;border-radius:10px;background:none;border:0;text-align:left;font:inherit;cursor:pointer}
+nav a.on,nav a:hover,nav button:hover{background:#3f5bd9}nav button{margin-top:auto}
+main{margin-left:200px;padding:24px 28px}.page{display:none}.page.on{display:block;animation:in .5s ease}
+@keyframes in{from{opacity:0;transform:translateY(18px)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}.kpi{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:18px}
+.c{background:var(--card);border-radius:16px;padding:20px;transition:transform .2s,box-shadow .2s;margin-bottom:18px}.c:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0002}
+h1,h2{margin:0 0 14px}h2{font-size:17px}.n{display:block;font-size:30px;font-weight:700}
+.r{display:grid;grid-template-columns:135px 1fr 95px;gap:10px;margin:10px 0;align-items:center}.r i{display:block;height:13px;border-radius:7px;background:var(--ac);animation:grow 1s ease}
+@keyframes grow{from{width:0}}
+polyline{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 1.5s ease}@keyframes draw{from{stroke-dashoffset:1}}
+.badge{color:#fff;border-radius:20px;padding:2px 14px;text-align:center}
+input,#ai button{font:inherit;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+form{display:flex;gap:8px}input{flex:1;min-width:0;cursor:text}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.q{font-weight:700;margin-top:16px}.a{white-space:pre-wrap;border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:6px;animation:in .4s}
+.dots i{display:inline-block;width:8px;height:8px;margin:0 3px;border-radius:50%;background:var(--ac);animation:hop .9s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes hop{50%{transform:translateY(-7px)}}
+@media(max-width:800px){nav{position:static;width:auto;flex-direction:row;flex-wrap:wrap}main{margin:0;padding:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
-<header><h1>Retail Intelligence Desk</h1>Sales, customer complaints and company policy in one place</header>
-<main><div>
-<section><h2>Ask the manager agent</h2><div id="log" aria-live="polite"></div><div class="chips" id="chips"></div>
-<form id="f"><input id="q" placeholder="Ask about sales, complaints or policy" aria-label="Your question" required minlength="2"><button class="go">Ask</button></form></section>
-</div><div><section class="k" id="k">Loading…</section><div id="charts"></div><a href="/api/reviews.csv">Download classified reviews</a></div></main>
+<body class="dark">
+<nav><b>RetailAI</b><a href="#dash">Dashboard</a><a href="#sales">Sales</a><a href="#complaints">Complaints</a><a href="#ai">AI Assistant</a><button id="theme">Light / Dark</button></nav>
+<main>
+<div class="page" id="dash"><h1>Business overview</h1><div class="grid kpi" id="kpi"></div><div class="c"><h2>Monthly sales (PKR millions)</h2><div id="line">Loading…</div></div></div>
+<div class="page" id="sales"><h1>Sales</h1><div class="grid"><div class="c" id="prod"></div><div class="c" id="city"></div></div></div>
+<div class="page" id="complaints"><h1>Complaints</h1><div class="grid"><div class="c" id="cats"></div><div class="c" id="risk"></div></div><a href="/api/reviews.csv" style="color:var(--ac)">Download classified reviews</a></div>
+<div class="page" id="ai"><h1>AI Assistant</h1><div class="c"><div class="chips" id="chips"></div><form id="f"><input id="q" aria-label="Question" placeholder="Ask about sales, complaints or policy" required minlength="2"><button>Ask</button></form><div id="log" aria-live="polite"></div></div></div>
+</main>
 <script>
-const $=id=>document.getElementById(id),num=v=>Math.round(v).toLocaleString();
+const $=id=>document.getElementById(id),num=v=>Math.round(v).toLocaleString(),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let D;
 function el(tag,cls,text,parent){const e=document.createElement(tag);e.className=cls;e.textContent=text;parent.append(e);return e}
-function bars(title,obj,unit=''){const s=el('section','','',$('charts'));el('h2','',title,s);const max=Math.max(...Object.values(obj));
+function bars(id,title,obj,unit=''){const s=$(id);s.textContent='';el('h2','',title,s);const max=Math.max(...Object.values(obj));
 for(const[n,v]of Object.entries(obj)){const r=el('div','r','',s);el('span','',n,r);el('i','','',el('span','','',r)).style.width=100*v/max+'%';el('span','',(unit?v:num(v))+unit,r)}}
-fetch('/api/dashboard').then(r=>r.json()).then(d=>{const s=d.summary;$('k').textContent='';
-for(const[l,v]of[['Net revenue (PKR)',s.net],['Discounts (PKR)',s.discount],['Completed orders',s.completed_orders],['Duplicates removed',s.duplicates_removed]]){const x=el('div','','',$('k'));el('b','n',num(v),x);el('span','',l,x)}
-bars('Revenue by product (PKR)',Object.fromEntries(d.products.map(p=>[p.product_name,p.revenue])));bars('Monthly sales (PKR)',d.monthly);
-bars('Defect complaint rate',Object.fromEntries([...d.products].sort((a,b)=>b.defect_rate-a.defect_rate).map(p=>[p.product_name,p.defect_rate])),'%');bars('Review categories',d.categories)});
-async function ask(t){el('div','q',t,$('log'));const a=el('div','a','Working…',$('log'));
+function count(e,end){const t0=performance.now();(function f(t){const p=still?1:Math.min((t-t0)/1200,1);e.textContent=num(end*p);if(p<1)requestAnimationFrame(f)})(t0)}
+function draw(page){if(!D)return;const s=D.summary,p=D.products;
+if(page=='dash'){$('kpi').textContent='';for(const[l,v]of[['Net revenue (PKR)',s.net],['Discounts (PKR)',s.discount],['Completed orders',s.completed_orders],['Duplicates removed',s.duplicates_removed]]){const c=el('div','c','',$('kpi'));el('span','',l,c);count(el('span','n','',c),v)}
+const m=Object.entries(D.monthly),max=Math.max(...m.map(x=>x[1])),xy=m.map(([k,v],i)=>[40+i*(720/(m.length-1)),220-190*v/max,k,v]);
+$('line').innerHTML=`<svg viewBox="0 0 800 260" width="100%" role="img" aria-label="Monthly sales line chart" fill="currentColor" font-size="13" text-anchor="middle"><polyline pathLength="1" fill="none" stroke="var(--ac)" stroke-width="4" points="${xy.map(a=>a[0]+','+a[1]).join(' ')}"/>${xy.map(([x,y,k,v])=>`<circle cx="${x}" cy="${y}" r="5"/><text x="${x}" y="${y-12}">${(v/1e6).toFixed(2)}</text><text x="${x}" y="250">${k}</text>`).join('')}</svg>`}
+if(page=='sales'){bars('prod','Revenue by product (PKR)',Object.fromEntries(p.map(x=>[x.product_name,x.revenue])));bars('city','Revenue by city (PKR)',D.cities)}
+if(page=='complaints'){bars('cats','Review categories',D.categories);const r=$('risk');r.textContent='';el('h2','','Product risk (defect rate)',r);
+[...p].sort((a,b)=>b.defect_rate-a.defect_rate).forEach(x=>{const row=el('div','r','',r),[l,c]=x.defect_rate>=7?['High','#c0334d']:x.defect_rate>=4?['Medium','#8f5600']:['Low','#0b7566'];el('span','',x.product_name,row);el('span','',x.defect_rate+'%',row);el('span','badge',l,row).style.background=c})}}
+function route(){const page=['dash','sales','complaints','ai'].includes(location.hash.slice(1))?location.hash.slice(1):'dash';
+document.querySelectorAll('.page').forEach(e=>e.classList.toggle('on',e.id==page));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+page));draw(page);scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+fetch('/api/dashboard').then(r=>r.json()).then(d=>{D=d;route()}).catch(()=>$('line').textContent='Data not loaded. Check that the server is running, then refresh.');
+$('theme').onclick=()=>document.body.classList.toggle('dark');
+async function ask(t){const box=el('div','','',$('log'));$('log').prepend(box);el('div','q',t,box);const a=el('div','a','',box),dots=el('span','dots','',a);for(let i=0;i<3;i++)el('i','','',dots);
 try{const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:t})});if(!r.ok)throw 0;const d=await r.json();
-a.textContent=d.answer;el('div','t','Agents used: '+d.agents.join(', '),a);
-if(d.sources.length){const x=el('details','t','',a);el('summary','','Sources',x);d.sources.forEach(c=>el('div','',`${c.source}, chunk ${c.chunk}: ${c.text}`,x))}}
-catch{a.textContent='No answer received. Check that the server is running, then ask again.'}a.scrollIntoView({block:'nearest'})}
+a.textContent=d.answer;el('div','','Agents used: '+d.agents.join(' → '),a).style.color='var(--ac)';
+if(d.sources.length){const x=el('details','','',a);el('summary','','Sources',x);d.sources.forEach(c=>el('div','',`${c.source}, chunk ${c.chunk}: ${c.text}`,x))}}
+catch{a.textContent='No ansswer received. Check that the server is running, then ask again.'}}
 ['Which product generated the highest revenue?','Which product received the most defect complaints?',"What is the company's refund policy?",'Which products should management investigate first?','Can a customer replace defective earbuds after five days?','Analyze customer complaints and recommend improvements'].forEach(t=>el('button','',t,$('chips')).onclick=()=>ask(t));
 $('f').onsubmit=e=>{e.preventDefault();ask($('q').value);$('q').value=''};
 </script>
